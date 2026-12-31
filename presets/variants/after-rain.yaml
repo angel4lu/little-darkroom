@@ -1,0 +1,63 @@
+name: After Rain
+family: cool-moody
+# Darker and calm, with earthy or teal colour, for grey days, streets and night.
+suits: [landscape-cloudy, city, person-landscape, face-closeup, group, night]
+photos: [cloudy-lake, rainy-street, old-alley, person-waterfall, man-in-city, bus-ride, night-platform, night-person, night-square, night-clock, night-skyline, night-neon-sign]
+variants:
+  A:
+    label: Deep teal
+    idea: Darker, with teal shadows and natural skin.
+    ratings: {landscape-cloudy: good, city: good, person-landscape: good, face-closeup: good, group: okay, night: good}
+    light: {exposure: -0.15, contrast: 20, highlights: -36, shadows: 18, whites: -6, blacks: -4}
+    color: {temperature: -18, saturation: -14, vibrance: 10}
+    hsl:
+      green: {hue: 30, saturation: -46}
+      blue: {hue: -14, saturation: -12}
+      orange: {saturation: 8, luminance: 12}
+    grading:
+      shadows: {hue: 190, saturation: 44}
+      highlights: {hue: 35, saturation: 14}
+    effects: {grain: 8, vignette: -20}
+  B:
+    label: Warm lamps
+    family: night
+    idea: 'Street lamps and dinners: dark, with a soft amber glow.'
+    ratings: {landscape-cloudy: okay, city: good, person-landscape: good, face-closeup: good, group: good, night: good}
+    light: {exposure: 0, contrast: 18, highlights: -30, shadows: 4, blacks: -10}
+    color: {temperature: 40, tint: 6, saturation: -12, vibrance: 14}
+    hsl:
+      red: {luminance: 8}
+      orange: {saturation: -8, luminance: 18}
+      yellow: {hue: -10, saturation: -10}
+    grading:
+      shadows: {hue: 28, saturation: 24}
+      highlights: {hue: 40, saturation: 40}
+    effects: {grain: 6, vignette: -18}
+  C:
+    label: Dark moss
+    family: undertone
+    idea: Low light and strong green shadows.
+    ratings: {landscape-cloudy: good, city: good, person-landscape: good, face-closeup: good, group: okay, night: okay}
+    light: {exposure: -0.2, contrast: 18, highlights: -38, shadows: 12, whites: -8}
+    color: {temperature: 8, tint: -8, saturation: -12, vibrance: 8}
+    hsl:
+      orange: {saturation: 4, luminance: 14}
+      green: {hue: -20, saturation: -14}
+      blue: {hue: -34, saturation: -40}
+    grading:
+      shadows: {hue: 95, saturation: 50}
+      highlights: {hue: 50, saturation: 24}
+    effects: {grain: 8, vignette: -20}
+  D:
+    label: Teal and amber
+    family: night
+    idea: 'Cinematic streets: teal darkness, amber lights.'
+    ratings: {landscape-cloudy: good, city: good, person-landscape: good, face-closeup: good, group: okay, night: good}
+    light: {exposure: -0.1, contrast: 24, highlights: -34, shadows: 8, whites: 4, blacks: -8}
+    color: {temperature: -8, vibrance: 20}
+    hsl:
+      blue: {hue: -24}
+    grading:
+      shadows: {hue: 188, saturation: 62}
+      highlights: {hue: 32, saturation: 46}
+    effects: {grain: 8, vignette: -16}

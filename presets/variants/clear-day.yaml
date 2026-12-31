@@ -1,0 +1,115 @@
+name: Clear Day
+family: minimal
+# The everyday category: natural filters for common photos. Joined on 2026-12-29
+# by the mildest or most natural filters of the other looks.
+# The names say which camera; this project is not connected to those brands.
+suits: [face-closeup, selfie, group, person-landscape, landscape-day, landscape-cloudy, city, object, food, indoor-warm, backlit, night]
+photos: [man-in-city, selfie-mountain, bus-ride, person-waterfall, beach-day, cloudy-lake, rainy-street, old-alley, food-plate, restaurant-table, cyclists, red-flower, night-person, night-square]
+variants:
+  A:
+    label: Minimal
+    idea: 'A minimal edit: calm, muted colour, soft highlights.'
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, landscape-day: okay, landscape-cloudy: good, city: good, object: okay, food: good, indoor-warm: good, backlit: okay, night: okay}
+    light: {exposure: 0.15, contrast: -4, highlights: -38, shadows: 16, whites: -4, blacks: 2}
+    color: {temperature: -2, saturation: -16, vibrance: -4}
+    hsl:
+      red: {saturation: 8}
+      orange: {saturation: 10, luminance: 8}
+    grading:
+      shadows: {hue: 215, saturation: 8}
+  B:
+    label: Airy
+    idea: 'Bright and airy: light, soft, low contrast.'
+    ratings: {face-closeup: good, selfie: good, group: okay, person-landscape: good, landscape-day: good, landscape-cloudy: good, city: good, object: good, food: good, indoor-warm: good, backlit: okay, night: okay}
+    light: {exposure: 0.45, contrast: -4, highlights: -34, shadows: 32, whites: 6, blacks: 2}
+    color: {temperature: 4, tint: 2, saturation: 0, vibrance: 12}
+    curve:
+      master:
+      - [0, 8]
+      - [64, 66]
+      - [128, 134]
+      - [192, 195]
+      - [255, 255]
+  C:
+    label: Kodak EasyShare
+    family: retro-camera
+    idea: 'Kodak colours: punchy and bright, deep blue skies, lively reds, slightly soft blacks.'
+    ratings: {face-closeup: okay, selfie: good, group: good, person-landscape: good, landscape-day: good, landscape-cloudy: good, city: good, object: good, food: good, indoor-warm: good, backlit: okay, night: good}
+    light: {exposure: 0.1, contrast: 20, highlights: 0, shadows: 4, whites: 6, blacks: 4}
+    color: {temperature: 4, tint: 2, saturation: 16, vibrance: 26}
+    curve:
+      master:
+      - [0, 12]
+      - [64, 68]
+      - [128, 130]
+      - [192, 196]
+      - [255, 252]
+    hsl:
+      blue: {hue: -10, saturation: 34, luminance: -14}
+      aqua: {hue: 12, saturation: 20}
+      red: {saturation: 14}
+      orange: {saturation: 4}
+      yellow: {saturation: 12}
+      green: {saturation: 10}
+    grading:
+      shadows: {hue: 220, saturation: 16}
+    effects: {grain: 12, vignette: -12}
+  D:
+    label: Canon G7 X
+    family: retro-camera
+    idea: 'The flash favourite: bright warm faces, deep blacks, darker edges, almost no grain.'
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, landscape-day: good, landscape-cloudy: okay, city: good, object: good, food: good, indoor-warm: good, backlit: okay, night: okay}
+    light: {exposure: 0.35, contrast: 40, highlights: -6, shadows: -30, whites: 20, blacks: -34}
+    color: {temperature: 4, tint: 8, saturation: -4, vibrance: 12}
+    hsl:
+      orange: {saturation: 8, luminance: 10}
+      red: {saturation: 2, luminance: 4}
+    grading:
+      shadows: {hue: 20, saturation: 8}
+      highlights: {hue: 40, saturation: 10}
+    effects: {grain: 4, vignette: -50}
+  E:
+    label: Classic
+    family: warm
+    idea: 'Gentle golden light with natural skin.'
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, landscape-day: okay, landscape-cloudy: okay, city: good, object: good, food: good, indoor-warm: good, backlit: good, night: okay}
+    light: {exposure: 0.2, contrast: 8, highlights: -28, shadows: 26, whites: -10, blacks: 10}
+    color: {temperature: 38, tint: 5, vibrance: 12}
+    curve:
+      master:
+      - [0, 12]
+      - [64, 68]
+      - [128, 134]
+      - [192, 195]
+      - [255, 250]
+    hsl:
+      orange: {saturation: -14, luminance: 10}
+      yellow: {hue: -14, saturation: 6}
+      green: {hue: -28, saturation: -22}
+      blue: {saturation: -24}
+    grading:
+      shadows: {hue: 28, saturation: 12}
+      highlights: {hue: 42, saturation: 44}
+    effects: {grain: 8, vignette: -12}
+  F:
+    label: Blue CCD
+    family: retro-camera
+    idea: 'A 2000s camera by day: cool cyan cast, milky blacks, bright sky.'
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, landscape-day: good, landscape-cloudy: good, city: good, object: good, food: okay, indoor-warm: okay, backlit: okay, night: okay}
+    light: {exposure: 0.25, contrast: -10, highlights: 6, shadows: 14, whites: 10, blacks: 10}
+    color: {temperature: -30, tint: 6, saturation: -8, vibrance: 18}
+    curve:
+      master:
+      - [0, 14]
+      - [64, 70]
+      - [128, 134]
+      - [192, 198]
+      - [255, 252]
+    hsl:
+      blue: {hue: -10, saturation: 12}
+      green: {hue: 12, saturation: -14}
+      orange: {luminance: 6}
+    grading:
+      shadows: {hue: 205, saturation: 34}
+      highlights: {hue: 190, saturation: 10}
+    effects: {grain: 12, vignette: -10}

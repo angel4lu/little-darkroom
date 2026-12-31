@@ -1,0 +1,77 @@
+name: Pencil and Ink
+family: black-and-white
+# Black and white, from soft to strong.
+# Joins the former looks Soft Pencil and Ink.
+suits: [face-closeup, selfie, group, person-landscape, object, city, night, backlit, landscape-cloudy]
+photos: [man-in-city, selfie-mountain, bus-ride, person-waterfall, red-flower, old-alley, rainy-street, night-platform, night-person, night-skyline, cyclists, cloudy-lake]
+variants:
+  A:
+    label: Sepia
+    idea: Clearly brown, like a family archive.
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, object: okay, city: good, night: {rating: avoid, note: the dark sky turns muddy brown}, backlit: okay, landscape-cloudy: good}
+    monochrome: true
+    light: {exposure: 0.1, contrast: 2, highlights: -28, shadows: 20, whites: -16, blacks: 8}
+    curve:
+      master:
+      - [0, 24]
+      - [64, 72]
+      - [128, 130]
+      - [192, 193]
+      - [255, 242]
+    grading:
+      shadows: {hue: 32, saturation: 34}
+      midtones: {hue: 36, saturation: 24}
+      highlights: {hue: 42, saturation: 36}
+    effects: {grain: 14, vignette: -14}
+  C:
+    label: White minimal
+    idea: Bright and clean, with pale skin tones and white whites.
+    ratings: {face-closeup: good, selfie: good, group: okay, person-landscape: good, object: okay, city: good, night: okay, backlit: okay, landscape-cloudy: good}
+    monochrome: true
+    light: {exposure: 0.45, contrast: 4, highlights: -10, shadows: 30, whites: 14, blacks: 4}
+    curve:
+      master:
+      - [0, 8]
+      - [64, 74]
+      - [128, 142]
+      - [192, 204]
+      - [255, 255]
+    effects: {grain: 4}
+  F:
+    label: Street
+    idea: Gritty and faded, with heavy grain.
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, object: okay, city: good, night: okay, backlit: okay, landscape-cloudy: good}
+    monochrome: true
+    light: {exposure: 0.25, contrast: 44, shadows: 30, highlights: -24, whites: 6}
+    curve:
+      master:
+      - [0, 34]
+      - [64, 68]
+      - [128, 134]
+      - [192, 200]
+      - [255, 246]
+    effects: {grain: 36, vignette: -18}
+  G:
+    label: Noir
+    idea: Mostly shadow, for dramatic light.
+    ratings: {face-closeup: good, selfie: okay, group: okay, person-landscape: good, object: okay, city: good, night: {rating: avoid, note: dark parts turn fully black}, backlit: okay, landscape-cloudy: good}
+    monochrome: true
+    light: {exposure: -0.4, contrast: 56, highlights: -10, shadows: -16, whites: 20, blacks: -28}
+    effects: {grain: 16, vignette: -36}
+  H:
+    label: Blue ink
+    idea: Strong contrast with cold blue shadows.
+    ratings: {face-closeup: good, selfie: good, group: good, person-landscape: good, object: okay, city: good, night: good, backlit: good, landscape-cloudy: good}
+    monochrome: true
+    light: {exposure: 0.05, contrast: 46, highlights: -18, shadows: 10, whites: 10, blacks: -10}
+    curve:
+      master:
+      - [0, 12]
+      - [64, 68]
+      - [128, 128]
+      - [192, 192]
+      - [255, 250]
+    grading:
+      shadows: {hue: 222, saturation: 44}
+      highlights: {hue: 210, saturation: 10}
+    effects: {grain: 14, vignette: -16}

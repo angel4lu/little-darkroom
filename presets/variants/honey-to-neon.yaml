@@ -1,0 +1,158 @@
+name: Honey to Neon
+family: undertone
+# A colour tint over the whole photo, from warm to pink to blue. Joins Honey Hour.
+suits: [sunset, backlit, selfie, face-closeup, person-landscape, city, indoor-warm, night]
+photos: [selfie-mountain, man-in-city, person-waterfall, old-alley, rainy-street, sunset-houses, sunset-sea, cyclists, restaurant-table, night-square, night-skyline, night-person]
+variants:
+  A:
+    label: Sunkissed
+    family: warm
+    idea: 'Golden hour selfies: glowing, vivid warm light with natural skin.'
+    ratings: {sunset: good, backlit: good, selfie: good, face-closeup: good, person-landscape: good, city: good, indoor-warm: good, night: okay}
+    light: {exposure: -0.3, contrast: 12, highlights: -30, shadows: 30, blacks: -4}
+    color: {temperature: 62, tint: 18, vibrance: 36}
+    hsl:
+      red: {saturation: -14, luminance: 8}
+      orange: {saturation: -18, luminance: 14}
+      blue: {saturation: -10}
+    grading:
+      shadows: {hue: 24, saturation: 26}
+      midtones: {hue: 36, saturation: 18}
+      highlights: {hue: 42, saturation: 50}
+    effects: {vignette: -12}
+  B:
+    label: Warm digicam
+    family: retro-camera
+    idea: 'Indoor digicam: yellow lamp light, olive shadows, soft contrast.'
+    ratings: {sunset: good, backlit: okay, selfie: okay, face-closeup: okay, person-landscape: okay, city: okay, indoor-warm: okay, night: good}
+    light: {exposure: 0.35, contrast: 26, highlights: -10, shadows: 4, whites: 18, blacks: -8}
+    color: {temperature: 46, tint: -24, saturation: 2, vibrance: 20}
+    curve:
+      blue:
+      - [0, 0]
+      - [128, 114]
+      - [255, 236]
+    hsl:
+      red: {luminance: 6}
+      orange: {saturation: -6, luminance: 10}
+      yellow: {saturation: 14}
+    grading:
+      shadows: {hue: 75, saturation: 44}
+      midtones: {hue: 55, saturation: 14}
+      highlights: {hue: 48, saturation: 42}
+    effects: {grain: 20, vignette: -34}
+  C:
+    label: Peach
+    family: warm
+    idea: 'Peach tones: bright, soft and pink-orange.'
+    ratings: {sunset: good, backlit: good, selfie: okay, face-closeup: good, person-landscape: good, city: okay, indoor-warm: okay, night: okay}
+    light: {exposure: 0.3, contrast: -26, highlights: -24, shadows: 38, whites: -10, blacks: 22}
+    color: {temperature: 34, tint: 40, saturation: 4, vibrance: 12}
+    curve:
+      master:
+      - [0, 14]
+      - [64, 72]
+      - [128, 136]
+      - [192, 198]
+      - [255, 250]
+    grading:
+      shadows: {hue: 350, saturation: 34}
+      midtones: {hue: 12, saturation: 26}
+      highlights: {hue: 18, saturation: 60}
+  D:
+    label: Pink sunset
+    family: warm
+    idea: 'Sunset at the beach: pastel pink and lilac skies.'
+    ratings: {sunset: good, backlit: good, selfie: {rating: avoid, note: skin turns pink}, face-closeup: okay, person-landscape: good, city: okay, indoor-warm: okay, night: okay}
+    light: {exposure: -0.1, contrast: -8, highlights: -40, shadows: 24, blacks: 8}
+    color: {temperature: 30, tint: 22, vibrance: 30}
+    hsl:
+      blue: {hue: 34, luminance: 4}
+      orange: {hue: -14}
+      yellow: {hue: -20}
+    curve:
+      master:
+      - [0, 10]
+      - [64, 68]
+      - [128, 130]
+      - [192, 194]
+      - [255, 250]
+    grading:
+      shadows: {hue: 278, saturation: 24}
+      midtones: {hue: 335, saturation: 10}
+      highlights: {hue: 342, saturation: 34}
+  E:
+    label: Soft doll
+    family: undertone
+    idea: Very bright, pale and milky with a hint of pink.
+    ratings: {sunset: okay, backlit: okay, selfie: good, face-closeup: good, person-landscape: good, city: good, indoor-warm: good, night: {rating: avoid, note: the dark sky turns pale grey}}
+    light: {exposure: 0.45, contrast: -22, highlights: -20, shadows: 34, whites: 4, blacks: 14}
+    color: {temperature: -2, tint: 10, saturation: -18, vibrance: 10}
+    curve:
+      master:
+      - [0, 22]
+      - [64, 74]
+      - [128, 138]
+      - [192, 200]
+      - [255, 255]
+    hsl:
+      red: {saturation: 8}
+      orange: {saturation: 4, luminance: 10}
+      green: {saturation: -20}
+    grading:
+      shadows: {hue: 320, saturation: 14}
+      highlights: {hue: 345, saturation: 18}
+  F:
+    label: Dusty rose
+    idea: Rose light over plum shadows.
+    ratings: {sunset: good, backlit: good, selfie: okay, face-closeup: good, person-landscape: good, city: good, indoor-warm: good, night: okay}
+    light: {exposure: 0.15, contrast: 2, highlights: -28, shadows: 20, whites: -8, blacks: 6}
+    color: {temperature: 4, tint: 14, saturation: -14, vibrance: 8}
+    curve:
+      master:
+      - [0, 14]
+      - [64, 68]
+      - [128, 132]
+      - [192, 194]
+      - [255, 248]
+    hsl:
+      orange: {saturation: -4, luminance: 8}
+      green: {saturation: -24}
+    grading:
+      shadows: {hue: 300, saturation: 24}
+      highlights: {hue: 345, saturation: 38}
+  G:
+    label: Berry
+    idea: Deep and dramatic, with wine shadows.
+    ratings: {sunset: good, backlit: good, selfie: okay, face-closeup: good, person-landscape: good, city: good, indoor-warm: good, night: good}
+    light: {exposure: -0.1, contrast: 20, highlights: -34, shadows: 10, whites: -8, blacks: -2}
+    color: {temperature: 6, tint: 9, saturation: -6, vibrance: 12}
+    hsl:
+      orange: {saturation: -10, luminance: 14}
+      green: {saturation: -20}
+    grading:
+      shadows: {hue: 328, saturation: 36}
+      highlights: {hue: 10, saturation: 22}
+    effects: {grain: 8, vignette: -18}
+  H:
+    label: Blue hour
+    family: cool-moody
+    idea: 'Blue all over: a clear blue cast over everything.'
+    ratings: {sunset: okay, backlit: okay, selfie: good, face-closeup: okay, person-landscape: good, city: good, indoor-warm: okay, night: good}
+    light: {exposure: -0.15, contrast: 10, highlights: -30, shadows: 6, blacks: 4}
+    color: {temperature: -42, tint: -6, saturation: -10, vibrance: 12}
+    hsl:
+      orange: {saturation: 0, luminance: 12}
+    grading:
+      shadows: {hue: 225, saturation: 36}
+      highlights: {hue: 215, saturation: 16}
+  I:
+    label: Neon
+    family: night
+    idea: 'Neon signs: violet shadows, pink lights, strong colour.'
+    ratings: {sunset: good, backlit: good, selfie: {rating: avoid, note: skin turns pink-red}, face-closeup: {rating: avoid, note: skin turns pink-red}, person-landscape: okay, city: okay, indoor-warm: okay, night: good}
+    light: {exposure: 0.05, contrast: 26, highlights: -30, shadows: 10, whites: 10, blacks: -10}
+    color: {temperature: -22, tint: 26, saturation: 10, vibrance: 36}
+    grading:
+      shadows: {hue: 268, saturation: 60}
+      highlights: {hue: 325, saturation: 32}
