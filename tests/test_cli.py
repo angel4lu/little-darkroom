@@ -61,3 +61,5 @@ def test_release_makes_one_zip_per_look(tmp_path):
     assert {name: len(presets) for name, presets in files.items()} == {
         "Clear-Day.zip": 6, "Honey-to-Neon.zip": 9, "Flash-and-Film.zip": 8, "After-Rain.zip": 4, "Pencil-and-Ink.zip": 5}
     assert "Clear Day/Canon G7 X.xmp" in files["Clear-Day.zip"]
+    readme = (Path(__file__).parents[1] / "README.md").read_text()
+    assert all(f"/{name})" in readme for name in files)
