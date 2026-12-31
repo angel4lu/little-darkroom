@@ -1,0 +1,18 @@
+id: honey-hour
+name: Honey Hour
+family: warm
+description: Golden highlights and soft contrast, with skin kept natural.
+status: draft
+light: {exposure: 0.2, contrast: 8, highlights: -28, shadows: 26, whites: -10, blacks: 10}
+color: {temperature: 38, tint: 5, vibrance: 12}
+curve:
+  master: [[0, 12], [64, 66], [128, 134], [192, 198], [255, 250]]
+hsl:
+  orange: {saturation: -14, luminance: 10}
+  yellow: {hue: -14, saturation: 6}
+  green: {hue: -28, saturation: -22}
+  blue: {saturation: -24}
+grading:
+  shadows: {hue: 28, saturation: 12}
+  highlights: {hue: 42, saturation: 44}
+effects: {grain: 8, vignette: -12}

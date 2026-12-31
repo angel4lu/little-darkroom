@@ -1,0 +1,396 @@
+- id: face-closeup
+  file: face-closeup.jpg
+  types:
+  - face-closeup
+  author: William Stitt
+  source_url: https://commons.wikimedia.org/wiki/File:Face_portrait_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: portrait-flowers
+  file: portrait-flowers.jpg
+  types:
+  - face-closeup
+  author: Autumn Goodman
+  source_url: https://commons.wikimedia.org/wiki/File:Mother_Nature,_Summer_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: portrait-coffee
+  file: portrait-coffee.jpg
+  types:
+  - face-closeup
+  author: Drew Coffman
+  source_url: https://commons.wikimedia.org/wiki/File:Two_Hands_Cafe,_New_York,_United_States_(Unsplash_KCOqLoqpfk).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: person-coast
+  file: person-coast.jpg
+  types:
+  - person-landscape
+  author: Myles Tan
+  source_url: https://commons.wikimedia.org/wiki/File:Woman_on_a_slope_by_the_shore_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: group-three
+  file: group-three.jpg
+  types:
+  - group
+  author: Priscilla Du Preez
+  source_url: https://commons.wikimedia.org/wiki/File:Three_friends_by_train_tracks_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  note: Already bright and contrasty; judge strong presets with care.
+  kind: camera
+- id: food-bowl
+  file: food-bowl.jpg
+  types:
+  - food
+  author: Nirzar Pangarkar
+  source_url: https://commons.wikimedia.org/wiki/File:Fruity_breakfast_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: selfie-mountain
+  file: selfie-mountain.jpg
+  types:
+  - selfie
+  author: Wordsmatter32
+  source_url: https://commons.wikimedia.org/wiki/File:Susanne_Craig_Photo.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: man-in-city
+  file: man-in-city.jpg
+  types:
+  - face-closeup
+  author: Qasimfarasat
+  source_url: https://commons.wikimedia.org/wiki/File:Qasim_Farasat_portrait_Picture_at_the_city_of_Toronto_in_April_2020.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: person-waterfall
+  file: person-waterfall.jpg
+  types:
+  - person-landscape
+  author: ArnoBOUJIKA
+  source_url: https://commons.wikimedia.org/wiki/File:D%C3%A9part_et_arriv%C3%A9_%C3%A0_l%E2%80%99a%C3%A9roport_de_Singapour-Changi,_28.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: bus-ride
+  file: bus-ride.jpg
+  types:
+  - group
+  author: 玄史生
+  source_url: https://commons.wikimedia.org/wiki/File:People_holding_smartphones_in_Capital_Bus_657-U5_(54338906358).jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: beach-day
+  file: beach-day.jpg
+  types:
+  - landscape-day
+  author: Tiia Monto
+  source_url: https://commons.wikimedia.org/wiki/File:Cavtat_beach.jpg
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+- id: cloudy-lake
+  file: cloudy-lake.jpg
+  types:
+  - landscape-cloudy
+  author: Tiia Monto
+  source_url: https://commons.wikimedia.org/wiki/File:Mountain_lake_in_Austria_5.jpg
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+- id: sunset-houses
+  file: sunset-houses.jpg
+  types:
+  - sunset
+  author: Dmartin969
+  source_url: https://commons.wikimedia.org/wiki/File:Ave_Maria_Sunset.jpg
+  licence: Public domain
+  licence_url: https://commons.wikimedia.org/wiki/File:Ave_Maria_Sunset.jpg
+  retrieved: '2026-12-27'
+  kind: phone
+- id: night-platform
+  file: night-platform.jpg
+  types:
+  - night
+  author: Nesnad
+  source_url: https://commons.wikimedia.org/wiki/File:Kadosawabashi_Station_at_night_-_2023_July_4_various_20_07_32_077000.jpeg
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+- id: night-person
+  file: night-person.jpg
+  types:
+  - night
+  author: ArnoBOUJIKA
+  source_url: https://commons.wikimedia.org/wiki/File:Singapour_apr%C3%A8s_le_soleil,_44.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: old-alley
+  file: old-alley.jpg
+  types:
+  - city
+  author: Benoît Prieur
+  source_url: https://commons.wikimedia.org/wiki/File:Vue_de_la_rue_Basse_(Monaco)_en_novembre_2021.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: red-flower
+  file: red-flower.jpg
+  types:
+  - object
+  author: Deejriley
+  source_url: https://commons.wikimedia.org/wiki/File:ECHO_Asia_raised_plant_beds2019.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: food-plate
+  file: food-plate.jpg
+  types:
+  - food
+  author: Heeheemalu
+  source_url: https://commons.wikimedia.org/wiki/File:Taiwanese_chicken_roll_in_Keelung_MiaoKou_Night_Market.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: restaurant-table
+  file: restaurant-table.jpg
+  types:
+  - indoor-warm
+  author: Benoît Prieur
+  source_url: https://commons.wikimedia.org/wiki/File:Table_du_Harenguier_(Beynost)_en_novembre_2021.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-27'
+  kind: phone
+- id: cyclists
+  file: cyclists.jpg
+  types:
+  - backlit
+  author: Bertrand SOUBEYRAND
+  source_url: https://commons.wikimedia.org/wiki/File:Cyclistes_coucher_de_soleil_vieux_port_de_Marseille-photo_Bertrand_SOUBEYRAND.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: night-clock
+  file: night-clock.jpg
+  types:
+  - night
+  author: BSRF
+  source_url: https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Clock_Tower_at_night,_2021.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: night-square
+  file: night-square.jpg
+  types:
+  - night
+  author: 茅野ふたば
+  source_url: https://commons.wikimedia.org/wiki/File:Qifeng_Park_in_Night_(February_16,_2025).jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: night-city-park
+  file: night-city-park.jpg
+  types:
+  - night
+  author: lazy fri13th
+  source_url: https://commons.wikimedia.org/wiki/File:Night_in_Songpagu.jpg
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  retrieved: '2026-12-27'
+  kind: phone
+- id: sunset-sea
+  file: sunset-sea.jpg
+  types:
+  - sunset
+  author: Kgbo
+  source_url: https://commons.wikimedia.org/wiki/File:Sunsets_of_Cottesloe,_Western_Australia,_July_2022.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: rainy-street
+  file: rainy-street.jpg
+  types:
+  - city
+  - landscape-cloudy
+  author: Kenneth  Allen
+  source_url: https://commons.wikimedia.org/wiki/File:Main_Street,_Portrush_-_geograph.org.uk_-_7861221.jpg
+  licence: CC BY-SA 2.0
+  licence_url: https://creativecommons.org/licenses/by-sa/2.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: backlit-sea
+  file: backlit-sea.jpg
+  types:
+  - backlit
+  - sunset
+  author: Tiago Aguiar
+  source_url: https://commons.wikimedia.org/wiki/File:Sunset_Portrait_(Unsplash).jpg
+  licence: CC0 1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  retrieved: '2026-12-27'
+  kind: camera
+- id: night-skyline
+  file: night-skyline.jpg
+  types:
+  - night
+  author: 加蛋不加價
+  source_url: https://commons.wikimedia.org/wiki/File:Night_view_of_New_Taipei_20201117.jpg
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  retrieved: '2026-12-27'
+  kind: phone
+- id: night-neon-sign
+  file: night-neon-sign.jpg
+  types:
+  - night
+  author: OathOn
+  source_url: https://commons.wikimedia.org/wiki/File:Victorian_commercial_building_at_43_High_Street_(Jade_Garden_Chinese_restaurant),_Chatham,_Kent,_England,_at_night,_featuring_red_brick_facade_with_white_stucco_bay_windows_and_a_central_decorative_gable_-_15_October_2025.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-27'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: selfie-cat
+  file: selfie-cat.jpg
+  types:
+  - object
+  author: Roc0ast3r
+  source_url: https://commons.wikimedia.org/wiki/File:Red_tabby_cat_taking_selfie.jpg
+  licence: Public domain
+  licence_url: https://commons.wikimedia.org/wiki/File:Red_tabby_cat_taking_selfie.jpg
+  retrieved: '2026-12-31'
+  kind: phone
+- id: friends-cliff
+  file: friends-cliff.jpg
+  types:
+  - group
+  author: Philip Terry Graham
+  source_url: https://commons.wikimedia.org/wiki/File:Travellers_at_Wedding_Cake_Rock,_December_2014.jpg
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  retrieved: '2026-12-31'
+  kind: phone
+- id: sunset-lagoon
+  file: sunset-lagoon.jpg
+  types:
+  - sunset
+  author: Dronepicr
+  source_url: https://commons.wikimedia.org/wiki/File:Sunset_In_Bonaire_(224518193).jpeg
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  retrieved: '2026-12-31'
+  kind: phone
+- id: rainy-walk
+  file: rainy-walk.jpg
+  types:
+  - landscape-cloudy
+  author: Jacklee
+  source_url: https://commons.wikimedia.org/wiki/File:Fort_Canning_Road,_Singapore,_on_a_rainy_day_-_20140316.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-31'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: night-market
+  file: night-market.jpg
+  types:
+  - night
+  author: BSRF
+  source_url: https://commons.wikimedia.org/wiki/File:G%C3%BCzelbah%C3%A7e_Night_Market.jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-31'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: foggy-forest
+  file: foggy-forest.jpg
+  types:
+  - landscape-cloudy
+  author: Roc0ast3r
+  source_url: https://commons.wikimedia.org/wiki/File:Fog_in_forest_at_Kent,_Washington_-_2.jpg
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  retrieved: '2026-12-31'
+  kind: phone
+- id: pink-umbrella
+  file: pink-umbrella.jpg
+  types:
+  - landscape-day
+  author: Sri Chinnu
+  source_url: https://commons.wikimedia.org/wiki/File:Calangute_beach_bear_Panaji,_Goa_(December_2018).jpg
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  retrieved: '2026-12-31'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
+- id: tapas-plate
+  file: tapas-plate.jpg
+  types:
+  - food
+  author: Michal Osmenda from Brussels, Belgium
+  source_url: https://commons.wikimedia.org/wiki/File:Spanish_mix_of_tapas_(7068994247).jpg
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  retrieved: '2026-12-31'
+  kind: phone
+- id: old-town-roofs
+  file: old-town-roofs.jpg
+  types:
+  - city
+  author: CedarGlen86
+  source_url: https://commons.wikimedia.org/wiki/File:Tallinn_old_city_picture.jpg
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0
+  retrieved: '2026-12-31'
+  kind: phone
+- id: summer-meadow
+  file: summer-meadow.jpg
+  types:
+  - landscape-day
+  author: Steve Daniels
+  source_url: https://commons.wikimedia.org/wiki/File:A_grassy_meadow_in_Abingdon_-_geograph.org.uk_-_7860893.jpg
+  licence: CC BY-SA 2.0
+  licence_url: https://creativecommons.org/licenses/by-sa/2.0
+  retrieved: '2026-12-31'
+  kind: phone
+  note: 'Share-alike: edited versions must carry this same licence.'
