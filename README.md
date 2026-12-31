@@ -153,4 +153,4 @@ Every photo was made smaller, cropped and filtered. Edited versions of CC BY-SA 
 
 ## Licence
 
-The code and presets are under the [MIT licence](LICENSE). The photos keep the licences of their authors, listed above.
+The code and presets are under the [MIT licence](LICENSE). The photos keep the licences of their authors: the table above credits the pictures on this page, and [photos.yaml](photos/photos.yaml) credits every test photo.
