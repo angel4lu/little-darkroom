@@ -37,12 +37,16 @@ Find your kind of photo, then choose how far you want to go.
 
 ## Import into Lightroom
 
-These steps are for Lightroom on iPhone.
+The presets work in Lightroom on phones, tablets and computers. Download a ZIP, then import it:
 
-1. Download a look and save it to **Files → On My iPhone**.
-2. In Lightroom, open any photo and tap **Edit → Presets → Yours → ⋯ → Import Presets**.
-3. Choose the ZIP file. If Lightroom refuses it, tap the ZIP in Files to unzip it, then choose the presets inside.
-4. Import each look only once. The filters appear under **Yours**.
+| Your Lightroom | Where to import |
+|---|---|
+| **Phone or tablet** | Open a photo, then **Edit → Presets → Yours → ⋯ → Import Presets** |
+| **Lightroom on a computer** | **File → Import Profiles & Presets** |
+| **Lightroom Classic** | **Develop → Presets panel → + → Import Presets** |
+
+- If Lightroom does not accept the ZIP, unzip it first and choose the `.xmp` files inside.
+- Import each filter only once: choose the ZIP with everything, or the looks you want.
 
 ## All 32 filters
 
