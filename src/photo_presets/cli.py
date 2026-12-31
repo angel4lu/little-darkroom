@@ -69,20 +69,25 @@ def _export_versions(root, look):
     print(f"dist/lightroom/: {len(versions)} files")
 
 
+def _zip_presets(path, versions):
+    """Presets in one folder per look; the same bytes for the same presets."""
+    with zipfile.ZipFile(path, "w") as archive:
+        for preset in versions:
+            entry = zipfile.ZipInfo(f"{preset['group']}/{preset['name']}.xmp")  # always the same date
+            entry.compress_type = zipfile.ZIP_DEFLATED
+            entry.external_attr = 0o644 << 16
+            archive.writestr(entry, export_lightroom(preset))
+    print(f"dist/release/{path.name}: {len(versions)} presets")
+
+
 def _release(root):
-    """The downloads: one ZIP of Lightroom presets per look, the same bytes for the same presets."""
+    """The downloads: one ZIP per look, and one with every look."""
     looks = load_variants(root)
     folder = root / "dist/release"
     folder.mkdir(parents=True, exist_ok=True)
     for id, look in looks.items():
-        path = folder / f"{look['name'].replace(' ', '-')}.zip"
-        with zipfile.ZipFile(path, "w") as archive:
-            for _, preset in version_presets(looks, id):
-                entry = zipfile.ZipInfo(f"{look['name']}/{preset['name']}.xmp")  # always the same date
-                entry.compress_type = zipfile.ZIP_DEFLATED
-                entry.external_attr = 0o644 << 16
-                archive.writestr(entry, export_lightroom(preset))
-        print(f"{path.relative_to(root)}: {len(look['variants'])} presets")
+        _zip_presets(folder / f"{look['name'].replace(' ', '-')}.zip", [p for _, p in version_presets(looks, id)])
+    _zip_presets(folder / "All-Filters.zip", [p for _, p in version_presets(looks)])
 
 
 def _variant_file(root, photos, name, look, run):

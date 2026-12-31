@@ -54,12 +54,14 @@ def test_every_version_is_exported_in_the_folder_of_its_look(tmp_path, capsys):
                                                                     "canon-g7-x", "classic", "blue-ccd")}
 
 
-def test_release_makes_one_zip_per_look(tmp_path):
+def test_release_makes_one_zip_per_look_and_one_with_all(tmp_path):
     root = project(tmp_path)
     assert main(["--root", str(root), "release"]) == 0
     files = {p.name: ZipFile(p).namelist() for p in (root / "dist/release").iterdir()}
     assert {name: len(presets) for name, presets in files.items()} == {
-        "Clear-Day.zip": 6, "Honey-to-Neon.zip": 9, "Flash-and-Film.zip": 8, "After-Rain.zip": 4, "Pencil-and-Ink.zip": 5}
+        "Clear-Day.zip": 6, "Honey-to-Neon.zip": 9, "Flash-and-Film.zip": 8, "After-Rain.zip": 4, "Pencil-and-Ink.zip": 5,
+        "All-Filters.zip": 32}
     assert "Clear Day/Canon G7 X.xmp" in files["Clear-Day.zip"]
+    assert sorted(files.pop("All-Filters.zip")) == sorted(n for names in files.values() for n in names)
     readme = (Path(__file__).parents[1] / "README.md").read_text()
-    assert all(f"/{name})" in readme for name in files)
+    assert all(f"/{name})" in readme for name in [*files, "All-Filters.zip"])

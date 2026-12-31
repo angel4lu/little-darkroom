@@ -28,6 +28,7 @@ Find your kind of photo, then choose how far you want to go.
 
 | Look | Filters | Lightroom presets |
 |---|---|---|
+| **Everything** | 32 | [All-Filters.zip](https://github.com/angel4lu/little-darkroom/releases/latest/download/All-Filters.zip) |
 | **Clear Day** | 6 | [Clear-Day.zip](https://github.com/angel4lu/little-darkroom/releases/latest/download/Clear-Day.zip) |
 | **Honey to Neon** | 9 | [Honey-to-Neon.zip](https://github.com/angel4lu/little-darkroom/releases/latest/download/Honey-to-Neon.zip) |
 | **Flash and Film** | 8 | [Flash-and-Film.zip](https://github.com/angel4lu/little-darkroom/releases/latest/download/Flash-and-Film.zip) |
